@@ -7,10 +7,6 @@ WORKDIR /app
 
 COPY package.json pnpm-lock.yaml ./
 
-ARG NEXT_PUBLIC_SERVER_ENV
-
-ENV NEXT_PUBLIC_SERVER_ENV=${NEXT_PUBLIC_SERVER_ENV}
-
 RUN npm install -g pnpm
 
 RUN pnpm install
